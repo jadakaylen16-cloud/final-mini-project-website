@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio website of creative graphic designer offering branding, illustrations, and UI design.">
+    <title>Graphic Designer | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">JK<span>DESIGNS</span></h1>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul id="nav-links">
+                <li><a class="active" href="index.html">Home</a></li>
+                <li><a href="about.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Hello, I'm <span>Jada Kaylen Varias</span></h2>
+            <p>I am a passionate and detail-oriented Graphic Designer dedicated to creating visual solutions 
+    that are both impactful and meaningful. With experience in branding, illustration, editorial 
+    design, and digital content creation, I help businesses and individuals bring their ideas to 
+    life through creative storytelling and strategic design. My work blends artistic expression with 
+    clean, modern aesthetics to ensure every project communicates clearly, emotionally, and effectively.</p>
+            <p>Whether you’re looking to establish a strong brand identity, elevate your online presence, or 
+    create eye-catching visuals for your next campaign, I bring creativity, professionalism, and a 
+    deep understanding of design principles to every project. Let’s work together to transform your 
+    ideas into compelling designs that leave a lasting impression.</p>
+            <button class="btn" onclick="showGreeting()">Click for Greeting</button>
+            <p id="greeting"></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© <span id="year"></span> JKDESIGNS | All Rights Reserved</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
